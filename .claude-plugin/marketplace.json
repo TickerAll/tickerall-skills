@@ -1,0 +1,25 @@
+{
+  "name": "tickerall-skills",
+  "owner": {
+    "name": "TickerAll",
+    "url": "https://tickerall.com"
+  },
+  "description": "Agent instructions for building on the TickerAll API (MT4/MT5 broker accounts over REST and WebSocket).",
+  "plugins": [
+    {
+      "name": "tickerall",
+      "source": "./plugins/tickerall",
+      "description": "Teaches your coding agent to build on TickerAll: connect a broker account, trade safely with idempotency keys, handle TRADE_UNCONFIRMED, stream ticks, verify webhooks.",
+      "license": "MIT",
+      "homepage": "https://tickerall.com/docs#ai-agents",
+      "keywords": [
+        "tickerall",
+        "metatrader",
+        "mt4",
+        "mt5",
+        "trading",
+        "api"
+      ]
+    }
+  ]
+}

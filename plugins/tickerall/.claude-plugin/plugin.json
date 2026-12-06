@@ -1,0 +1,13 @@
+{
+  "name": "tickerall",
+  "version": "1.0.0",
+  "description": "Teaches your coding agent to build on TickerAll: connect a broker account, trade safely with idempotency keys, handle TRADE_UNCONFIRMED, stream ticks, verify webhooks.",
+  "author": {
+    "name": "TickerAll",
+    "url": "https://tickerall.com"
+  },
+  "homepage": "https://tickerall.com/docs#ai-agents",
+  "repository": "https://github.com/TickerAll/tickerall-skills",
+  "license": "MIT",
+  "keywords": ["tickerall", "metatrader", "mt4", "mt5", "trading", "api"]
+}
